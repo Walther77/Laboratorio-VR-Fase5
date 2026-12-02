@@ -68,20 +68,36 @@ The repository contains the following main folders:
 5. Launch the application.
 6. Test the virtual environment and object interactions.
 
-## 6. Project Downloads
+## 6. APK Digital Signature Verification
+
+The Android APK was digitally signed using a custom Java Keystore.
+
+The signature was verified using the Android SDK `apksigner` tool.
+
+- **Keystore file:** `DEMO2-release.keystore`
+- **Key alias:** `demo2release`
+- **Signature scheme:** APK Signature Scheme v2
+- **Signing algorithm:** RSA
+- **Key size:** 2048 bits
+- **Verification result:** Successful (`Verifies: true`)
+- **Number of signers:** 1
+
+The APK passed the cryptographic signature verification process.
+
+## 7. Project Downloads
 
 - **Android APK:** [Download APK](https://1drv.ms/u/c/2a4bcc5d2fa3b5d2/IQBn_P_AlV6LTpnaMKyCAlVUAVi5H8B2-OYnmvC6jEglzR4?e=o6qMO4)
 - **Unity Source Code:** [Download Unity Project ZIP](https://1drv.ms/u/c/2a4bcc5d2fa3b5d2/IQA7ShmjOqHZR5JtTUizquSsAU9ejRoZKBhUuszA1DBAGXU?e=M90CXv)
 - **GitHub Repository:** https://github.com/Walther77/Laboratorio-VR-Fase5
 - **International Showcase:** https://walther77.itch.io/laboratorio-vr-fase-5
 
-## 7. Known Issues
+## 8. Known Issues
 
-- Physical Meta Quest headset testing has not yet been documented.
+- Physical Meta Quest headset testing has not yet been performed.
 - Performance measurements on physical VR hardware remain pending.
 - Device compatibility may vary depending on hardware and XR configuration.
 
-## 8. Future Improvements
+## 9. Future Improvements
 
 - Optimize performance for standalone VR devices.
 - Improve visual quality and environmental details.
@@ -90,7 +106,7 @@ The repository contains the following main folders:
 - Improve audio and animation feedback.
 - Perform additional testing on Meta Quest hardware.
 
-## 9. AI Tools Used
+## 10. AI Tools Used
 
 ChatGPT was used as an educational support tool during project development for technical guidance, troubleshooting, documentation organization, and explanations of Unity and XR concepts.
 
@@ -98,7 +114,7 @@ Generative AI was also used to create promotional visual material for the projec
 
 The development, implementation, and final validation of the project remain the responsibility of the student.
 
-## 10. Author
+## 11. Author
 
 **Walther77**
 
